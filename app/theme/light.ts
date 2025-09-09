@@ -6,6 +6,7 @@ import { sizes } from './sizes';
 import { components } from './components';
 
 export const lightTheme = {
+  scheme: 'light',
   colors,
   typography,
   spacing,

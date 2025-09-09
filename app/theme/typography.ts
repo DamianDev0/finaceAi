@@ -1,9 +1,9 @@
 
 export const typography = {
   fonts: {
-    regular: 'System',
-    medium: 'System',
-    bold: 'System',
+    regular: 'Poppins-Regular',
+    medium: 'Poppins-Medium',
+    bold: 'Poppins-Bold',
   },
   sizes: {
     xs: 12,
